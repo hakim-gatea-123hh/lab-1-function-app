@@ -7,7 +7,7 @@ app = func.FunctionApp()
 @app.route(
     route="SubmitMessage",
     methods=["GET", "POST"],
-    auth_level=func.AuthLevel.FUNCTION
+    auth_level=func.AuthLevel.ANONYMOUS
 )
 @app.queue_output(
     arg_name="message",
